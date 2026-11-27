@@ -1,0 +1,179 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+}
+
+.page {
+  max-width: 760px;
+  margin: 32px auto 64px;
+  padding: 0 16px;
+}
+
+h1 {
+  margin-bottom: 8px;
+}
+
+.lead {
+  color: #555;
+  margin-bottom: 24px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e2e6ea;
+  border-radius: 10px;
+  padding: 20px 22px;
+  margin-bottom: 20px;
+}
+
+form {
+  display: grid;
+  gap: 12px;
+}
+
+label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input {
+  font: inherit;
+  font-weight: normal;
+  padding: 8px 10px;
+  border: 1px solid #c9d0d6;
+  border-radius: 6px;
+}
+
+input:focus {
+  outline: 2px solid #2f6fed;
+  border-color: #2f6fed;
+}
+
+button {
+  width: fit-content;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 6px;
+  background: #2f6fed;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #2558c4;
+}
+
+button:disabled {
+  background: #9bb6ef;
+  cursor: default;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filters button {
+  background: #e8eef8;
+  color: #1e3a8a;
+}
+
+.filters button:hover:not(:disabled) {
+  background: #d5e2f8;
+}
+
+.filters button.active {
+  background: #2f6fed;
+  color: #fff;
+}
+
+.messages {
+  margin-bottom: 20px;
+  padding: 10px 12px;
+  border-radius: 6px;
+}
+
+.messages p {
+  margin: 0 0 6px;
+}
+
+.messages p:last-child {
+  margin-bottom: 0;
+}
+
+.messages.info {
+  background: #eef4ff;
+  border: 1px solid #c5d7fb;
+  color: #1e3a8a;
+}
+
+.messages.ok {
+  background: #eefaf1;
+  border: 1px solid #b7e4c7;
+  color: #1b7a3a;
+}
+
+.messages.error {
+  background: #fff2f2;
+  border: 1px solid #f0b4b4;
+  color: #9b1c1c;
+}
+
+.book-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+}
+
+.book-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 12px 0;
+  border-top: 1px solid #eceff2;
+}
+
+.book-list .title {
+  font-weight: bold;
+}
+
+.book-list .title.read {
+  color: #777;
+  text-decoration: line-through;
+}
+
+.book-list .status {
+  color: #555;
+  font-size: 14px;
+}
+
+.book-list .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.book-list .actions button {
+  background: #eef2f6;
+  color: #223;
+}
+
+.book-list .actions button:hover:not(:disabled) {
+  background: #dde3ea;
+}
+
+.empty {
+  color: #777;
+  border-top: 0;
+  padding-top: 12px;
+}
